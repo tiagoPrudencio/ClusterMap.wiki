@@ -35,6 +35,7 @@ You will find documentation about ClusterMap project from [documentation.pdf](ht
 
 * **Tiago P. Silvano** - *Cartographic Engineer* - tiagoprudencio16@gmail.com
 * **Bryan M. Correa** - *Cartographic Engineer* - bryan.maia.c7@gmail.com
+* **Philipe Borba** - *Cartographic Engineer* - borba.philipe@eb.mil.br
 
     
 
